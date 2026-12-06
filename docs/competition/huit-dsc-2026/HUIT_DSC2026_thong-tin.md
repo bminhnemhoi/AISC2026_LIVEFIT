@@ -60,9 +60,9 @@ BTC phải báo mọi thay đổi về thời gian, địa điểm hay hình th�
 - **Cách xét giải cho đội khách mời do BTC quyết định và thông báo trước vòng sơ khảo (13/12/2026).** Cần theo dõi thông báo này, vì có thể đội khách mời được xếp hạng riêng hoặc không nhận tiền thưởng.
 - Phiếu đăng ký vẫn ghi MSSV, lớp, email theo trường mình (TĐT). Nên email BTC xác nhận đội đã nằm trong danh sách khách mời.
 
-Nếu dùng lại dự án **LiveLift** (đã dự thi Sáng tạo trẻ Quốc gia về AI 2026 và AISC'26) làm đề tài HUIT DSC, cần lưu ý Điều 4.4:
-- Đề tài **chưa được đạt giải ở cuộc thi khác**. Nếu LiveLift đã đạt giải thì không được dùng lại.
-- Phải **khai báo** là đề tài phát triển từ dự án trước và **nêu rõ đóng góp mới**. Trong phiếu đăng ký, tick "Phát triển từ đồ án, nghiên cứu trước đó".
+Đề tài phát triển từ dự án **LiveLift** của nhóm. **Đã xác nhận ngày 06/12/2026:** LiveLift mới chỉ được xây dựng, **chưa đem đi dự thi và chưa đạt giải** ở cuộc thi nào, nên hợp lệ theo Điều 4.4. Vẫn phải:
+- **khai báo** là đề tài phát triển từ dự án trước (phiếu đăng ký đã tick "Phát triển từ đồ án, nghiên cứu trước đó") và **nêu rõ đóng góp mới**;
+- trong báo cáo **không nhắc** tới cuộc thi khác; mục Phụ lục "Thành tích" ghi "Chưa có".
 
 ## 3. Nội dung dự thi (điểm khác biệt lớn so với các cuộc thi "đấu bảng")
 

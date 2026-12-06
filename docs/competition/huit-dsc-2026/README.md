@@ -7,8 +7,8 @@ Thư mục này gom toàn bộ thông tin chính thức về **HUIT Data Science
 | Mốc | Hạn |
 |---|---|
 | Đăng ký (form Google) | hết **23:59 thứ Tư 02/12/2026** |
-| **Nộp hồ sơ sơ khảo**: báo cáo PDF theo mẫu + video ≤ 5 phút + link code/data | **23:59 CN 06/12/2026** |
-| Vòng sơ khảo (chấm hồ sơ, đội có mặt trả lời BGK) | 13:30 CN 13/12/2026 |
+| **Nộp hồ sơ sơ khảo**: báo cáo theo mẫu + video **3–5 phút** (link video trong Phụ lục) — xem `thong-bao-so-3.md` | **23:59 CN 06/12/2026** |
+| Vòng sơ khảo (chấm hồ sơ, đội có mặt trả lời BGK) | **13:30 thứ Bảy 12/12/2026, Hội trường C** (Thông báo số 3) |
 | Công bố vào chung kết (tối đa 15 đội, ≥ 50/100) | muộn nhất 15/12/2026 |
 | Nộp poster A0 dọc + slide | 23:59 CN 10/01/2027 |
 | Vòng chung kết (6 phút trình bày + 4 phút Q&A) | 13:00 CN 17/01/2027 |

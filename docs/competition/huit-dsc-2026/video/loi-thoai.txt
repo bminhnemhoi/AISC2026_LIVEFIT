@@ -1,0 +1,26 @@
+[S1]
+Một phiên livestream bán hàng. Người dẫn ghim sản phẩm, và bảng điều khiển báo: lượt bấm tăng ba mươi hai phần trăm. Nhưng nếu tác động thật của việc ghim... bằng không thì sao?
+
+[S2]
+Chúng em là đội Ép Prin-xi-pồ, Trường Đại học Tôn Đức Thắng, với đề tài: Phát hiện lift ảo trên bảng điều khiển livestream bán hàng.
+
+[S3]
+Người dẫn thường ghim sản phẩm đúng lúc phòng đang đông, hoặc khi bình luận đang sôi nổi. Những lúc đó, lượt bấm vốn đã cao, dù có ghim hay không. Bảng điều khiển trộn lẫn hai thứ: tác động thật của thẻ ghim, và tác động của thời điểm ghim. Phần chênh lệch sai ấy, chúng em gọi là lift ảo. Và người bán đang dựa vào nó để quyết định có ghim tiếp hay không.
+
+[S4]
+Để mô phỏng sát thực tế, chúng em dùng bộ dữ liệu công khai KuaiLive của nền tảng Kuaishou, công bố tại hội nghị SIGIR năm hai nghìn không trăm hai mươi sáu, với hơn một triệu một trăm năm mươi nghìn phòng livestream bán hàng. Thời gian xem lệch phải rất mạnh: một nửa lượt vào phòng chỉ ở lại khoảng năm giây, nhưng nhóm người xem gắn bó ở lại trung vị gần bốn phút. Tốc độ bình luận đo được trên dữ liệu thật được dùng để hiệu chỉnh mô phỏng.
+
+[S5]
+Ý tưởng cốt lõi là thực nghiệm placebo: chúng em đặt tác động thật của việc ghim bằng không. Khi đó, mọi mức tăng đo được đều là sai lệch. Chúng em mô phỏng hai kiểu người dẫn: một người ghim theo đám đông, một người ghim theo không khí bình luận. Rồi đem sáu cách đo ra kiểm tra, từ bảng điều khiển, chuẩn hoá theo người xem, hiệu ứng cố định, spline thời gian, cho đến học máy kép. Mỗi kịch bản được lặp lại hai trăm lần.
+
+[S6]
+Với người dẫn ghim theo đám đông, bảng điều khiển báo lift ảo trung bình ba mươi hai phần trăm, và chín mươi mốt phần trăm số lần sẽ khiến người bán kết luận sai. Chuẩn hoá theo số người xem sửa được lỗi này. Nhưng với người dẫn ghim theo không khí, sai lệch nằm ở thứ ta không quan sát được. Bảng điều khiển báo bốn mươi sáu phần trăm. Hiệu ứng cố định và spline vẫn còn hai mươi hai đến hai mươi bảy phần trăm. Ngay cả học máy kép vẫn lệch khoảng bảy phần trăm.
+
+[S7]
+Lời giải không nằm ở một mô hình phức tạp hơn, mà ở thiết kế thí nghiệm. Chúng em chia phiên live thành các khối năm phút, bốc thăm trước khối nào ghim, khối nào không, rồi niêm phong lịch. Phân tích bằng kiểm định ngẫu nhiên hoá cho tỷ lệ báo nhầm sáu phần trăm, sát mức năm phần trăm danh nghĩa, và gần như không còn sai lệch. Khối năm phút cũng cho lực phát hiện cao nhất, so với khối mười và mười lăm phút.
+
+[S8]
+Phương pháp này được đóng gói trong sản phẩm LiveLift của nhóm. Người bán tạo phiên live, hệ thống bốc thăm lịch bật tắt trước khi lên sóng, màn hình người dẫn không hiển thị lịch, và sau phiên, trang kết quả báo tác động kèm khoảng tin cậy, cùng kết luận: đổi, giữ, hay đo thêm.
+
+[S9]
+Hạn chế của đề tài: kết quả hiện là mô phỏng được hiệu chỉnh theo dữ liệu thật, chưa có phiên thử nghiệm với người bán. Với ba phiên, lực phát hiện tác động ba mươi phần trăm mới đạt năm mươi sáu phần trăm, nên cần nhiều phiên hơn. Thông điệp của chúng em: đừng tin lift trên bảng điều khiển. Hãy bốc thăm để đo. Xin cảm ơn hội đồng.
