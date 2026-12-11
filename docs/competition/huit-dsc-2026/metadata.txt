@@ -1,0 +1,66 @@
+# ===== METADATA DỰ ÁN — HUIT DATA SCIENCE CHALLENGE 2026 =====
+# Cập nhật lần cuối: 2026-12-02 23:10
+# Các ô "<CHƯA ĐIỀN>" là thông tin đội tự bổ sung.
+
+[cuoc_thi]
+ten               = HUIT Data Science Challenge 2026
+don_vi_to_chuc    = Khoa CNTT - Trường ĐH Công Thương TP.HCM (HUIT); chuyên môn: Bộ môn Khoa học dữ liệu
+hinh_thuc         = Tự chọn đề tài KHDL -> hồ sơ + video (sơ khảo) -> poster + thuyết trình (chung kết)
+dau_moi           = TS. Trần Thị Thanh Dịu - diuttt@huit.edu.vn
+dia_diem          = Thư viện Trường, 140 Lê Trọng Tấn, P. Tây Thạnh, TP.HCM
+
+[moc_thoi_gian]
+dang_ky_han           = 2026-12-02 23:59
+nop_ho_so_so_khao     = 2026-12-06 23:59  (báo cáo PDF theo mẫu + video <=5 phút + link code/data)
+vong_so_khao          = 2026-12-13 13:30
+cong_bo_chung_ket     = muộn nhất 2026-12-15
+nop_poster_slide      = 2027-01-10 23:59  (poster A0 dọc bản mềm + slide)
+vong_chung_ket        = 2027-01-17 13:00
+
+[nguon_chinh_thuc]
+thong_bao     = https://fit.huit.edu.vn/thong-bao/thong-bao-to-chuc-cuoc-thi-huit-data-science-challenge-2026
+thong_bao_ts  = https://ts.huit.edu.vn/thong-bao/thong-bao-to-chuc-cuoc-thi-huit-data-science-challenge-2026
+the_le_pdf    = https://fit.huit.edu.vn/app_web/Images/Documents/N00CT/khdl-the-le-huit-data-science-challenge-2026.pdf
+mau_dang_ky   = https://fit.huit.edu.vn/app_web/Images/Documents/N00CT/mau_dang_ky_huit_data_science_challenge_2026_it.docx
+mau_bao_cao   = https://fit.huit.edu.vn/app_web/Images/Documents/N00CT/mau_bao_cao_huit_data_2026-20261202141926-2d54.docx
+form_dang_ky  = https://docs.google.com/forms/d/e/1FAIpQLSfdH5NuroskcUVrjbTDwcYw66P6EMoPmi6oTrhBOwZudlDcsg/viewform
+fanpage       = https://www.facebook.com/HUITFIT
+phieu_cham    = KHÔNG CÔNG BỐ RIÊNG - chỉ có bảng tiêu chí tại Thể lệ Điều 7 (đã tìm ngày 2026-12-02)
+lan_kiem_tra_cuoi = 2026-12-02 23:05 (web Khoa + web Tuyển sinh + tìm kiếm web; CHƯA kiểm tra fanpage)
+
+[tai_lieu_trong_thu_muc]
+HUIT_DSC2026_thong-tin.md                              = tổng hợp thể lệ + checklist
+khdl-the-le-huit-data-science-challenge-2026.pdf       = thể lệ gốc (tải 2026-12-02)
+rubric-cham-diem.md                                    = rubric chính thức + rubric tự chấm
+mau-bao-cao.md                                         = cấu trúc/định dạng mẫu báo cáo
+mau_bao_cao_huit_data_2026-20261202141926-2d54.docx    = mẫu báo cáo gốc (tải 2026-12-02)
+phieu-dang-ky.md                                       = hướng dẫn phiếu đăng ký
+mau_dang_ky_huit_data_science_challenge_2026_it.docx   = mẫu phiếu đăng ký gốc
+
+[doi_thi]
+ten_doi              = <CHƯA ĐIỀN>
+so_thanh_vien        = <CHƯA ĐIỀN>  (2-4)
+doi_truong           = <CHƯA ĐIỀN>  (họ tên - MSSV - lớp - email - SĐT Zalo)
+thanh_vien_2         = <CHƯA ĐIỀN>
+thanh_vien_3         = <CHƯA ĐIỀN>
+thanh_vien_4         = <CHƯA ĐIỀN>
+giang_vien_huong_dan = <CHƯA ĐIỀN>  (không bắt buộc)
+
+[de_tai]
+ten_de_tai           = <CHƯA ĐIỀN>
+dang_bai_toan        = <CHƯA ĐIỀN>  (phân tích / dự báo / phân loại / phát hiện quy luật / hỗ trợ ra quyết định)
+nguoi_dung_ket_qua   = <CHƯA ĐIỀN>
+quyet_dinh_ho_tro    = <CHƯA ĐIỀN>
+nguon_du_lieu        = <CHƯA ĐIỀN>  (tên nguồn + link + giấy phép)
+nguon_goc_de_tai     = <CHƯA ĐIỀN>  (mới / phát triển từ đồ án - nếu cũ phải nêu đóng góp mới)
+cong_cu_ai_ben_ngoai = <CHƯA ĐIỀN>  (phải khai báo trong báo cáo - Điều 8.1)
+
+[trang_thai_nop]
+da_nop_form_dang_ky      = <CHƯA XÁC NHẬN>
+da_nhan_link_nop_ho_so   = <CHƯA>  (BTC gửi cho đội trưởng sau khi đăng ký)
+link_ma_nguon            = <CHƯA CÓ>
+link_du_lieu_mau         = <CHƯA CÓ>
+link_video               = <CHƯA CÓ>
+bao_cao_pdf              = <CHƯA CÓ>
+da_nop_ho_so_so_khao     = <CHƯA>
+vao_chung_ket            = <CHƯA BIẾT>
